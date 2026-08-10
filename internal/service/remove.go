@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/K31NER/gofer.git/internal/config"
+	"github.com/K31NER/gofer/internal/config"
 )
 
 func RemoveService(name string) error {

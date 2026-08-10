@@ -4,7 +4,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/K31NER/gofer.git/internal/config"
+	"github.com/K31NER/gofer/internal/config"
 	"github.com/goccy/go-yaml"
 )
 
