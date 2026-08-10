@@ -1,4 +1,4 @@
-module github.com/K31NER/gofer.git
+module github.com/K31NER/gofer
 
 go 1.25.5
 
