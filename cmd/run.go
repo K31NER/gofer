@@ -3,8 +3,8 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/K31NER/gofer.git/internal/runner"
-	"github.com/K31NER/gofer.git/internal/service"
+	"github.com/K31NER/gofer/internal/runner"
+	"github.com/K31NER/gofer/internal/service"
 	"github.com/spf13/cobra"
 )
 
